@@ -4,7 +4,7 @@ Engineering depth for fintech; payment architecture, regulatory systems, and tec
 
 > For topics in this repository, see [GLOSSARY](GLOASSARY.md)
 
-> **IMPORTANT: Further articles are moved to [Kratika Jain](https://kratikajain.com/). This repo is obsolete now. Pease refer to the link for all latest topics.** 
+> **IMPORTANT: Further articles are moved to [Kratika Jain]([https://kratikajain.com/](https://kratikajain.substack.com/)). This repo is obsolete now. Pease refer to the link for all latest topics.** 
 ---
 
 ## About This Repository
